@@ -5,17 +5,19 @@ author: Marc Moskowitz
 utterance:
     -
         literal: "The human named 'The sound a human-roller [specific Earth animal?] makes' wants to learn. Words in Wide- and Angle-human-speak."
-        loose: leighjen has questions. Here are answers in Latin and English (in addition to Rikchik).
+        loose: "leighjen has questions. Here are answers in Latin and English (in addition to Rikchik)."
         text: Human-N-Quality-0 Roller-N-Source-1 Sound-N-Quality-1 Human-R-Source-1 Learn-V-Patient-0 Want-V-End-2 Span-N-Qualityrec-0 Big-N-Quality-1 Two-N-Includesrec-0 Junction-N-Quality-1 Gather-M-Quality-2 Human-M-Quality-1 Talk-I-Instrument-1 Word-I-End-1
         note: "The translations of the two human language names were derived from potential etymologies of their places of origin: 'Latium' has been suggested to derive from Latin 'latus' (wide/broad) and 'England' comes from Old English 'Englaland' (land of the Angles, a Germanic tribe whose homonym is being used).
     -
-        literal: 
-        loose: 
-        text: 
+        literal: "I go to the house not-never. I think about me, the beast-human, and the small bouncers in the house. Just as not-never, I go with thinking to lands of number and thought."
+        loose: "Often, home. I'll think about being home with the Hobbit or the cats. Perhaps just as often, I'll zone off into entirely theoretical realms of number or idea."
+        text: Home-P-Destination-0 Me-R-Patient-0 Move-V-Patient-2 Zero-M-Quality-0 Zero-M-Quality-1 Sequence-I-End-2 Me-R-Includesrec-0 Beast-N-Includesrec-0 Human-R-Includesrec-1 Small-M-Quality-0 Bouncer-R-Includesrec-1 Home-P-Patient-3 Me-R-Agent-0P Think-V-End-2 Number-M-Quality-0 Think-M-Quality-0 Ground-N-Includesrec-0 Circle-P-Destination-3 Think-I-Instrument-0 Me-R-Patient-0 Move-V-Patient-3 Zero-M-Quality-0O Zero-M-Quality-1P Sequence-I-End-2
+        note: A response to the question, "Where do you go when you daydream?"
     -
-        literal: 
-        loose: 
-        text: 
+        literal: I had been lifted. I held a big rock, then something new happened, then I held nothing. After, I made myself bigly big with regards to the area of friendliness. And all the change made me talk happily.
+        loose: "Light. I was suddenly free of all that weight. I also felt significantly more cool, in the social sense. And I laughed at the newness of it all."
+        text: Repulsion-V-Patientrec-0 Me-R-End-1 Big-M-Quality-0 Rock-T-Patient-1 Me-R-Agent-0P Have-V-Patient-2 Zero-M-Quality-0 Span-I-Quality-1 Zero-T-Patient-0 Me-R-Agent-0P Have-V-Patient-2 Sequence-I-End-3 Before-M-Patientrec-0 Me-R-Agent-1 Me-R-Patient-0 Friend-M-Qualityrec-0 Circle-M-Instrument-1 Big-M-Quality-0 Big-M-End-4 All-I-Patient-0 Change-I-Agent-1 Me-R-Patient-0P Happy-M-Quality-0 Talk-V-End-3
+        note: A response to the question, "What did it feel like when you cut off your hair? "
     -
         literal: 
         loose: 
