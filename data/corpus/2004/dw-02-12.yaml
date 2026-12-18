@@ -17,11 +17,12 @@ utterance:
         literal: I had been lifted. I held a big rock, then something new happened, then I held nothing. After, I made myself bigly big with regards to the area of friendliness. And all the change made me talk happily.
         loose: "Light. I was suddenly free of all that weight. I also felt significantly more cool, in the social sense. And I laughed at the newness of it all."
         text: Repulsion-V-Patientrec-0 Me-R-End-1 Big-M-Quality-0 Rock-T-Patient-1 Me-R-Agent-0P Have-V-Patient-2 Zero-M-Quality-0 Span-I-Quality-1 Zero-T-Patient-0 Me-R-Agent-0P Have-V-Patient-2 Sequence-I-End-3 Before-M-Patientrec-0 Me-R-Agent-1 Me-R-Patient-0 Friend-M-Qualityrec-0 Circle-M-Instrument-1 Big-M-Quality-0 Big-M-End-4 All-I-Patient-0 Change-I-Agent-1 Me-R-Patient-0P Happy-M-Quality-0 Talk-V-End-3
-        note: A response to the question, "What did it feel like when you cut off your hair? "
+        note: A response to the question, "What did it feel like when you cut off your hair?"
     -
-        literal: 
-        loose: 
-        text: 
+        literal: "I learned of the beast-human (the Hobbit), then there was little time, then I with thought was able to love her. She hailed me when I was painting the mouth to say she loved me, or something before that hailing, and I with thought was able to love her. It is painful for me to think of a time when I was friends with her and did not love her."
+        loose: "[I knew I loved the Hobbit] early, very early. Possibly when she called me to tell me she loved me while I was brushing my teeth. But most likely earlier than that. It's hard for me to believe there was a time when I knew her and didn't love her."
+        text: Beast-N-Quality-0 Human-R-Patient-1 Me-R-Agent-0 Learn-V-Patient-2 Small-M-Quality-0 Span-I-Quality-1 Human-R-Patient-0P Me-R-Agent-0P Love-V-Patient-2 Me-R-Agent-0P Think-I-Instrument-0 Have-V-Patient-3 Sequence-I-End-3 Mouth-R-Destination-0 Paint-V-Agentrec-1 Me-R-Destination-1P Beast-N-Quality-0 Human-R-Agent-1 Me-R-Patient-0P Love-V-Patient-2 Talk-V-Destination-1 Human-R-Agent-0P Hail-V-Patient-3 Hail-V-Agent-0P After-M-Patientrec-1 Thing-I-Patient-1 Choice-I-Patient-2 Have-V-Patient-0P Gather-I-Patient-2 Sequence-I-End-1 Human-R-Patient-0P Me-R-Agent-0P Friend-V-Patient-2 Human-R-Patient-0P Me-R-Agent-0P Zero-M-Quality-0 Love-V-Patient-3 Gather-V-Patient-2 Sequence-I-Patient-1 Pain-M-Quality-0 Me-R-Agent-0P Think-V-End-3
+        note: A response to the question, "When did you first know that you loved the Hobbit?"
     -
         literal: 
         loose: 
