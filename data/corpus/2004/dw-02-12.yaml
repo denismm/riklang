@@ -20,14 +20,16 @@ utterance:
         note: A response to the question, "What did it feel like when you cut off your hair?"
     -
         literal: "I learned of the beast-human (the Hobbit), then there was little time, then I with thought was able to love her. She hailed me when I was painting the mouth to say she loved me, or something before that hailing, and I with thought was able to love her. It is painful for me to think of a time when I was friends with her and did not love her."
-        loose: "[I knew I loved the Hobbit] early, very early. Possibly when she called me to tell me she loved me while I was brushing my teeth. But most likely earlier than that. It's hard for me to believe there was a time when I knew her and didn't love her."
+        loose: "(I knew I loved the Hobbit) early, very early. Possibly when she called me to tell me she loved me while I was brushing my teeth. But most likely earlier than that. It's hard for me to believe there was a time when I knew her and didn't love her."
         text: Beast-N-Quality-0 Human-R-Patient-1 Me-R-Agent-0 Learn-V-Patient-2 Small-M-Quality-0 Span-I-Quality-1 Human-R-Patient-0P Me-R-Agent-0P Love-V-Patient-2 Me-R-Agent-0P Think-I-Instrument-0 Have-V-Patient-3 Sequence-I-End-3 Mouth-R-Destination-0 Paint-V-Agentrec-1 Me-R-Destination-1P Beast-N-Quality-0 Human-R-Agent-1 Me-R-Patient-0P Love-V-Patient-2 Talk-V-Destination-1 Human-R-Agent-0P Hail-V-Patient-3 Hail-V-Agent-0P After-M-Patientrec-1 Thing-I-Patient-1 Choice-I-Patient-2 Have-V-Patient-0P Gather-I-Patient-2 Sequence-I-End-1 Human-R-Patient-0P Me-R-Agent-0P Friend-V-Patient-2 Human-R-Patient-0P Me-R-Agent-0P Zero-M-Quality-0 Love-V-Patient-3 Gather-V-Patient-2 Sequence-I-Patient-1 Pain-M-Quality-0 Me-R-Agent-0P Think-V-End-3
         note: A response to the question, "When did you first know that you loved the Hobbit?"
     -
-        literal: 
-        loose: 
-        text: 
+        literal: I do not go away from friends. I move to the moving-art ground while friends drink water from grass.
+        loose: "No, (I would not leave my friends behind,) but I might go out onto the dance floor while they drink on the sidelines."
+        text: Friend-R-Destinationrec-0 Me-R-Agent-0 Zero-M-Quality-0 Move-V-End-3 Art-I-Qualityrec-0 Move-V-Patientrec-1 Ground-P-Destination-1 Me-R-Patient-0P Move-V-Patient-2 Friend-R-Agent-0P Grass-T-Source-0 Water-T-Patient-1 Mouth-V-Patient-2 Gather-V-Patient-2 Sequence-I-End-1
+        note: A response to the question, "You can dance if you want to. You can leave your friends behind. 'Cause your friends don't dance... But would you leave your friends behind?"
     -
         literal: 
         loose: 
-        text: 
+        text: Zero-M-Quality-0 God-R-Source-1 Hail-V-Means-1 Spot-N-Quality-0 Me-R-Agent-2 Fight-N-Actor-0 Home-N-Patient-1 Shield-N-Quality-1 God-I-Destination-0 Learn-N-Destination-0 Home-P-Destination-3 Learn-V-Patient-1 Zero-M-Quality-0 Want-V-Patient-2 Choice-V-Patient-2 One-N-Source-0 Two-M-Quality-1 Sun-T-Agent-0 Span-I-Quality-2 Me-I-Patient-0 Sequence-I-End-3 Zero-M-Quality-0 Me-P-Includes-1 Me-I-Includes-0 God-R-Source-0 Hail-V-Means-1 Spot-N-Quality-0O Me-R-Agent-2P God-R-Destination-0 Human-R-Patient-0 Junction-V-End-5 Me-R-Patient-0P What-M-Quality-0 Happy-V-End-2 Change-V-Task-0 Before-I-Patient-1 Pain-I-Element-0 Think-V-End-2 Me-I-Includes-0 Thing-I-Patient-1 Dead-V-Source-1 Pain-I-End-1P
+        note: A response to the question, "What was your 'road not taken?' How would you be different if you had taken it?
